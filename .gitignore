@@ -1,0 +1,22 @@
+node_modules/
+coverage/
+*.log
+.chain-data/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Local chain state
+chain.json
+*.db
+
