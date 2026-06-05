@@ -172,3 +172,106 @@ src/
 tests/          provided (do not modify)
 ```
 "# blockchain-zignaly" 
+
+This project is a simplified blockchain implementation developed as part of the Zignaly Blockchain Developer Home Task.
+
+The implementation includes:
+
+* Blockchain creation and validation
+* Proof of Work (PoW)
+* Transactions and transaction verification
+* Coinbase transactions and mining rewards
+* UTXO (Unspent Transaction Output) model
+* Wallet generation and transaction signing
+* Merkle Tree support
+* Mempool management
+* Chain replacement and validation
+* Persistence support
+* P2P synchronization
+* Unit and integration test coverage
+
+## Features
+
+### Cryptography
+
+* SHA-256 hashing
+* ECDSA key generation (secp256k1)
+* Digital signatures
+* Signature verification
+
+### Transactions
+
+* Coinbase transactions
+* UTXO-based spending
+* Transaction validation
+* Input/output tracking
+* Serialization and deserialization
+
+### Mining
+
+* Proof of Work consensus
+* Difficulty validation
+* Mining rewards
+* Block creation
+
+### Blockchain
+
+* Genesis block creation
+* Block validation
+* Chain validation
+* Longest-chain replacement
+* Double-spend protection
+
+### Networking
+
+* Peer-to-peer synchronization
+* Chain broadcasting
+* WebSocket communication
+
+### Storage
+
+* Save blockchain state
+* Load blockchain state
+* Serialization support
+
+## Installation
+
+```bash
+npm install
+```
+
+## Running Tests
+
+```bash
+npm test
+```
+
+Run specific test suites:
+
+```bash
+npm test -- tests/unit
+npm test -- tests/integration
+npm test -- tests/network
+npm test -- tests/storage
+```
+
+## Project Structure
+
+```text
+src/
+├── core/
+├── crypto/
+├── network/
+├── storage/
+├── api/
+└── util/
+
+tests/
+├── unit/
+├── integration/
+├── network/
+└── storage/
+```
+
+## Author
+Bangaru Karthik Reddy
